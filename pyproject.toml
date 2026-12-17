@@ -1,0 +1,12 @@
+[project]
+name = "cervical-cytology-project"
+version = "0.1.0"
+description = "5-class cervical cell image classification for ML Zoomcamp Capstone 1"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pillow",
+    "scikit-learn",
+    "fastapi",
+    "uvicorn",
+]
